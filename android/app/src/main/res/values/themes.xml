@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Earn1o1" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/emerald_green</item>
+        <item name="colorSecondary">@color/champagne_gold</item>
+        <item name="android:windowBackground">@color/midnight_navy</item>
+        <item name="android:statusBarColor">@color/midnight_navy</item>
+        <item name="android:navigationBarColor">@color/midnight_navy</item>
+    </style>
+
+    <style name="Theme.Earn1o1.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/midnight_navy</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/deep_blue</item>
+        <item name="postSplashScreenTheme">@style/Theme.Earn1o1</item>
+    </style>
+</resources>

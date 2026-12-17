@@ -1,0 +1,160 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-midnight-navy: #101827;
+  --color-deep-blue: #172438;
+  --color-emerald-green: #13B981;
+  --color-champagne-gold: #E6B85C;
+  --color-pure-white: #FFFFFF;
+  --color-verified-blue: #1D9BF0;
+  --color-silver-medal: #CBD5E1;
+  --color-bronze-medal: #D97706;
+
+  --color-light-primary: #006C49;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #70FBBE;
+  --color-light-on-primary-container: #002113;
+  --color-light-secondary: #7B5900;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFDEA4;
+  --color-light-on-secondary-container: #261900;
+  --color-light-surface: #FDFBFF;
+  --color-light-surface-container-low: #ECF0FF;
+  --color-light-surface-container: #DBE2F8;
+  --color-light-surface-container-high: #CBD5E1;
+  --color-light-on-surface: #101827;
+  --color-light-on-surface-variant: #3F4758;
+  --color-light-outline: #6F778A;
+  --color-light-outline-variant: #BFC6DB;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-success: #006C49;
+  --color-light-on-success: #FFFFFF;
+  --color-light-warning: #97711A;
+  --color-light-on-warning: #070707;
+
+  --color-dark-primary: #13B981;
+  --color-dark-on-primary: #002113;
+  --color-dark-primary-container: #005236;
+  --color-dark-on-primary-container: #BEFFDB;
+  --color-dark-secondary: #E6B85C;
+  --color-dark-on-secondary: #261900;
+  --color-dark-secondary-container: #5D4200;
+  --color-dark-on-secondary-container: #FFEFD6;
+  --color-dark-surface: #101827;
+  --color-dark-surface-container-low: #141C2B;
+  --color-dark-surface-container: #172438;
+  --color-dark-surface-container-high: #243145;
+  --color-dark-on-surface: #FFFFFF;
+  --color-dark-on-surface-variant: #BFC6DB;
+  --color-dark-outline: #8991A4;
+  --color-dark-outline-variant: #293041;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-success: #4FDEA3;
+  --color-dark-on-success: #002113;
+  --color-dark-warning: #EEC063;
+  --color-dark-on-warning: #261900;
+
+  --font-display: "Wix Madefor Display", sans-serif;
+  --font-headline: "Wix Madefor Display", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --radius-sm: 8px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-page-margin: 16px;
+
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 42px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg-mobile: 30px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 30px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 26px;
+  --text-headline-md--letter-spacing: -0.15px;
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-body-lg: 15px;
+  --text-body-lg--line-height: 22px;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-mono-md: 13px;
+  --text-mono-md--line-height: 18px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+@keyframes slideUpSheet {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-sheet-enter {
+  animation: slideUpSheet 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+@keyframes fadeInRow {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-feed-row {
+  animation: fadeInRow 200ms ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sheet-enter,
+  .animate-feed-row {
+    animation: none;
+  }
+}

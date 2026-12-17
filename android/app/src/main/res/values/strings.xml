@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">1o1 EARN</string>
+    <string name="app_tagline">Social Engagement Verified Rewards</string>
+    <string name="action_retry">Retry</string>
+    <string name="share_via">Share via 1o1 EARN</string>
+    <string name="error_load_title">Unable to Load 1o1 EARN</string>
+    <string name="error_load_message">Please check your connection or tap Retry to reload the application.</string>
+    <string name="error_render_title">Display Interrupted</string>
+    <string name="error_render_message">The app view restarted to protect stability. Tap Retry to continue.</string>
+    <string name="error_no_browser">No browser available to open this link.</string>
+    <string name="error_no_share_target">No app found to handle sharing.</string>
+</resources>

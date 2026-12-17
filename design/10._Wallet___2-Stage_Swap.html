@@ -1,0 +1,317 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wallet — 101 EARN</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="de7945132c63793d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-navy': '#101827',
+        'deep-blue': '#172438',
+        'emerald-green': '#13B981',
+        'champagne-gold': '#E6B85C',
+        'pure-white': '#FFFFFF',
+        'verified-blue': '#1D9BF0',
+        'silver-medal': '#CBD5E1',
+        'bronze-medal': '#D97706',
+        'light-primary': '#006C49',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#70FBBE',
+        'light-on-primary-container': '#002113',
+        'light-secondary': '#7B5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDEA4',
+        'light-on-secondary-container': '#261900',
+        'light-surface': '#FDFBFF',
+        'light-surface-container-low': '#ECF0FF',
+        'light-surface-container': '#DBE2F8',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface': '#101827',
+        'light-on-surface-variant': '#3F4758',
+        'light-outline': '#6F778A',
+        'light-outline-variant': '#BFC6DB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-success': '#006C49',
+        'light-on-success': '#FFFFFF',
+        'light-warning': '#97711A',
+        'light-on-warning': '#070707',
+        'dark-primary': '#13B981',
+        'dark-on-primary': '#002113',
+        'dark-primary-container': '#005236',
+        'dark-on-primary-container': '#BEFFDB',
+        'dark-secondary': '#E6B85C',
+        'dark-on-secondary': '#261900',
+        'dark-secondary-container': '#5D4200',
+        'dark-on-secondary-container': '#FFEFD6',
+        'dark-surface': '#101827',
+        'dark-surface-container-low': '#141C2B',
+        'dark-surface-container': '#172438',
+        'dark-surface-container-high': '#243145',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#BFC6DB',
+        'dark-outline': '#8991A4',
+        'dark-outline-variant': '#293041',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-success': '#4FDEA3',
+        'dark-on-success': '#002113',
+        'dark-warning': '#EEC063',
+        'dark-on-warning': '#261900',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '120ms',
+        'sheet-enter': '240ms',
+        'feed-update': '200ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'sheet-enter': '0ms',
+        'feed-update': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'feed-update': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col pb-24">
+    <!-- Header -->
+    <header class="sticky top-0 z-30 bg-light-surface/90 dark:bg-dark-surface/85 backdrop-blur-md border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqdRFaAre9vNIv23rBQeG_26JltFgloF_4JsJCyjztVCofhLxURZBru-Xd2ENDsb_2fcXKiuXEwTDgDD0ShstU1rkvVUeuRqcZxr7EG3-gZO4Zx1qPVTrH0e7DbZgVvB4LVfwpSeqfo10xIJ4_FdiwlHjmEpUIyieZWOB8VsO1jkU459xburwq6PYG3LLok-D-uBTJct5uF8TI-o6UE-XhnNs0lVXXdWqW-A1j9amEqFiZVAAs" alt="101 EARN" class="w-8 h-8 rounded-sm object-cover border border-champagne-gold/40" data-stitch-original-src="a9a1cae55448abdf===../../images/logo_101earn.jpg">
+        <h1 class="font-headline text-headline-md" data-design-text-token="headline-md">Wallet</h1>
+      </div>
+      <a href="../withdrawal/Withdrawal.html" class="inline-flex items-center gap-1 px-gutter-md py-1.5 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label">
+        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">payments</span>
+        <span class="text-label-md" data-design-text-token="label-md">Withdraw USD</span>
+      </a>
+    </header>
+
+    <main class="flex flex-col gap-gutter-lg px-page-margin pt-gutter-md">
+      <!-- Wallet Header Balance Card (Points as PTS, plus Available USD) -->
+      <section class="rounded-lg bg-gradient-to-br from-deep-blue to-midnight-navy border border-champagne-gold/40 p-gutter-lg shadow-xl flex flex-col gap-gutter-md text-pure-white">
+        <div class="flex items-start justify-between">
+          <div>
+            <span class="text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Points Balance</span>
+            <div class="flex items-baseline gap-gutter-xs mt-0.5">
+              <span class="font-display text-display-lg-mobile tabular-nums" data-design-text-token="display-lg-mobile">2,450</span>
+              <span class="text-label-lg font-label text-emerald-green" data-design-text-token="label-lg">PTS</span>
+            </div>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-emerald-green/20 text-emerald-green text-label-sm font-label" data-design-text-token="label-sm">Server Synced</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-pure-white/10">
+          <div>
+            <span class="text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Available Balance (AJK)</span>
+            <p class="font-headline text-title-md tabular-nums text-champagne-gold mt-0.5" data-design-text-token="title-md">24.50 AJK</p>
+          </div>
+          <div>
+            <span class="text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Available USD Balance</span>
+            <p class="font-headline text-title-md tabular-nums text-pure-white mt-0.5" data-design-text-token="title-md">$12.25 USD</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Two-Stage Visual Conversion Flow -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">Two-Stage Conversion</h2>
+          <span class="text-label-sm text-light-secondary dark:text-dark-secondary font-label" data-design-text-token="label-sm">Points → AJK Coin → USD</span>
+        </div>
+
+        <!-- Visual Stepper -->
+        <div class="flex items-center justify-between gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+          <span class="text-label-md font-label text-light-primary dark:text-dark-primary">1. Points</span>
+          <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">arrow_forward</span>
+          <span class="text-label-md font-label text-champagne-gold">2. AJK Coin</span>
+          <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">arrow_forward</span>
+          <span class="text-label-md font-label text-light-on-surface dark:text-dark-on-surface">3. USD</span>
+        </div>
+
+        <!-- Stage 1: Points to AJK Coin -->
+        <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container/90 border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h3 class="font-title text-title-md" data-design-text-token="title-md">Stage 1: Points → AJK Coin</h3>
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">100 PTS = 1 AJK</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <input type="number" id="pts-input" value="1000" min="500" step="100" class="flex-1 rounded bg-light-surface dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md">
+            <span class="text-label-md font-label text-light-primary dark:text-dark-primary tabular-nums" id="ajk-preview">≈ 10.00 AJK</span>
+          </div>
+          <p class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Min: 500 PTS • Max: 10,000 PTS • Backend Fee: 0%</p>
+          <button type="button" class="swap-btn w-full py-gutter-sm rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label" data-stage="Points to AJK Coin">
+            <span class="text-label-lg font-label" data-design-text-token="label-lg">Convert Points to AJK Coin</span>
+          </button>
+        </div>
+
+        <!-- Stage 2: AJK Coin to USD -->
+        <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container/90 border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h3 class="font-title text-title-md" data-design-text-token="title-md">Stage 2: AJK Coin → USD</h3>
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">1 AJK = $0.50 USD</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <input type="number" id="ajk-input" value="10" min="5" step="1" class="flex-1 rounded bg-light-surface dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md">
+            <span class="text-label-md font-label text-champagne-gold tabular-nums" id="usd-preview">≈ $4.90 USD</span>
+          </div>
+          <p class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Min: 5 AJK • Backend Fee: 2% • No direct Points-to-USD</p>
+          <button type="button" class="swap-btn w-full py-gutter-sm rounded bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-label" data-stage="AJK Coin to USD">
+            <span class="text-label-lg font-label" data-design-text-token="label-lg">Convert AJK Coin to USD</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Wallet History Tabs (Points, AJK Coin, USD, Conversions, Withdrawals) -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">Wallet History</h2>
+        <div role="tablist" class="flex overflow-x-auto gap-gutter-xs pb-1">
+          <button type="button" role="tab" aria-selected="true" class="hist-tab px-3 py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary text-label-sm font-label shrink-0">Points</button>
+          <button type="button" role="tab" aria-selected="false" class="hist-tab px-3 py-1.5 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant text-label-sm font-label shrink-0">AJK Coin</button>
+          <button type="button" role="tab" aria-selected="false" class="hist-tab px-3 py-1.5 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant text-label-sm font-label shrink-0">USD</button>
+          <button type="button" role="tab" aria-selected="false" class="hist-tab px-3 py-1.5 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant text-label-sm font-label shrink-0">Conversions</button>
+          <button type="button" role="tab" aria-selected="false" class="hist-tab px-3 py-1.5 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant text-label-sm font-label shrink-0">Withdrawals</button>
+        </div>
+
+        <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container/80 border border-light-outline-variant dark:border-dark-outline-variant divide-y divide-light-outline-variant dark:divide-dark-outline-variant">
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <p class="font-title text-title-md" data-design-text-token="title-md">Comment Reward Verified</p>
+              <p class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Today, 10:42 AM</p>
+            </div>
+            <span class="font-mono text-label-lg text-light-primary dark:text-dark-primary tabular-nums">+15 PTS</span>
+          </div>
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <p class="font-title text-title-md" data-design-text-token="title-md">Points → AJK Coin Swap</p>
+              <p class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Yesterday • Server Confirmed</p>
+            </div>
+            <span class="font-mono text-label-lg text-champagne-gold tabular-nums">+10.00 AJK</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Fixed 5-Tab Bottom Navigation -->
+    <nav aria-label="Main Navigation" class="fixed bottom-0 left-0 right-0 z-40 max-w-md mx-auto bg-light-surface/95 dark:bg-dark-surface/90 backdrop-blur-md border-t border-light-outline-variant dark:border-dark-outline-variant px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 items-center">
+        <a href="../home/HomeFeed.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Home</span>
+        </a>
+        <a href="../tasks/Tasks.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">task_alt</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Tasks</span>
+        </a>
+        <a href="../referrals/Referrals.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">group_add</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Referrals</span>
+        </a>
+        <a href="../wallet/Wallet.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-light-primary dark:text-dark-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">account_balance_wallet</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Wallet</span>
+        </a>
+        <a href="../profile/Profile.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Profile</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Conversion Confirmation Modal -->
+  <div id="swap-modal" hidden class="fixed inset-0 z-50 bg-midnight-navy/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-gutter-lg">
+    <div class="w-full max-w-md rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+      <h3 class="font-headline text-headline-md" id="swap-modal-title" data-design-text-token="headline-md">Confirm Conversion</h3>
+      <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+        This conversion is submitted to <span class="font-mono">/api/v1/wallet/convert</span> and will update your balance only after server confirmation.
+      </p>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <button type="button" id="cancel-swap" class="py-gutter-sm rounded border border-light-outline-variant dark:border-dark-outline-variant font-label">Cancel</button>
+        <button type="button" id="confirm-swap" class="py-gutter-sm rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label">Confirm Swap</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ptsInput = document.getElementById('pts-input');
+    const ajkPreview = document.getElementById('ajk-preview');
+    ptsInput.addEventListener('input', () => {
+      const val = parseFloat(ptsInput.value) || 0;
+      ajkPreview.textContent = `≈ ${(val / 100).toFixed(2)} AJK`;
+    });
+
+    const ajkInput = document.getElementById('ajk-input');
+    const usdPreview = document.getElementById('usd-preview');
+    ajkInput.addEventListener('input', () => {
+      const val = parseFloat(ajkInput.value) || 0;
+      usdPreview.textContent = `≈ $${(val * 0.5 * 0.98).toFixed(2)} USD`;
+    });
+
+    const swapModal = document.getElementById('swap-modal');
+    document.querySelectorAll('.swap-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.getElementById('swap-modal-title').textContent = `Confirm ${btn.dataset.stage}`;
+        swapModal.hidden = false;
+      });
+    });
+    document.getElementById('cancel-swap').addEventListener('click', () => swapModal.hidden = true);
+    document.getElementById('confirm-swap').addEventListener('click', () => swapModal.hidden = true);
+  </script>
+
+
+</body></html>

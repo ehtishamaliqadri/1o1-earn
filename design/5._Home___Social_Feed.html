@@ -1,0 +1,477 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Feed — 101 EARN</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="de7945132c63793d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-navy': '#101827',
+        'deep-blue': '#172438',
+        'emerald-green': '#13B981',
+        'champagne-gold': '#E6B85C',
+        'pure-white': '#FFFFFF',
+        'verified-blue': '#1D9BF0',
+        'silver-medal': '#CBD5E1',
+        'bronze-medal': '#D97706',
+        'light-primary': '#006C49',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#70FBBE',
+        'light-on-primary-container': '#002113',
+        'light-secondary': '#7B5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDEA4',
+        'light-on-secondary-container': '#261900',
+        'light-surface': '#FDFBFF',
+        'light-surface-container-low': '#ECF0FF',
+        'light-surface-container': '#DBE2F8',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface': '#101827',
+        'light-on-surface-variant': '#3F4758',
+        'light-outline': '#6F778A',
+        'light-outline-variant': '#BFC6DB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-success': '#006C49',
+        'light-on-success': '#FFFFFF',
+        'light-warning': '#97711A',
+        'light-on-warning': '#070707',
+        'dark-primary': '#13B981',
+        'dark-on-primary': '#002113',
+        'dark-primary-container': '#005236',
+        'dark-on-primary-container': '#BEFFDB',
+        'dark-secondary': '#E6B85C',
+        'dark-on-secondary': '#261900',
+        'dark-secondary-container': '#5D4200',
+        'dark-on-secondary-container': '#FFEFD6',
+        'dark-surface': '#101827',
+        'dark-surface-container-low': '#141C2B',
+        'dark-surface-container': '#172438',
+        'dark-surface-container-high': '#243145',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#BFC6DB',
+        'dark-outline': '#8991A4',
+        'dark-outline-variant': '#293041',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-success': '#4FDEA3',
+        'dark-on-success': '#002113',
+        'dark-warning': '#EEC063',
+        'dark-on-warning': '#261900',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '120ms',
+        'sheet-enter': '240ms',
+        'feed-update': '200ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'sheet-enter': '0ms',
+        'feed-update': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'feed-update': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col pb-24">
+    <!-- Compact Glassmorphic Header -->
+    <header class="sticky top-0 z-30 bg-light-surface/90 dark:bg-dark-surface/85 backdrop-blur-md border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqdRFaAre9vNIv23rBQeG_26JltFgloF_4JsJCyjztVCofhLxURZBru-Xd2ENDsb_2fcXKiuXEwTDgDD0ShstU1rkvVUeuRqcZxr7EG3-gZO4Zx1qPVTrH0e7DbZgVvB4LVfwpSeqfo10xIJ4_FdiwlHjmEpUIyieZWOB8VsO1jkU459xburwq6PYG3LLok-D-uBTJct5uF8TI-o6UE-XhnNs0lVXXdWqW-A1j9amEqFiZVAAs" alt="101 EARN" class="w-8 h-8 rounded-sm object-cover border border-champagne-gold/40" data-stitch-original-src="a9a1cae55448abdf===../../images/logo_101earn.jpg">
+        <span class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface tracking-tight" data-design-text-token="headline-md">101 EARN</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../wallet/Wallet.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container tabular-nums">
+          <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">toll</span>
+          <span class="text-label-md font-label" data-design-text-token="label-md">2,450 PTS</span>
+        </a>
+
+        <a href="../notifications/Notifications.html" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+          <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-light-primary dark:bg-dark-primary"></span>
+        </a>
+
+        <a href="../profile/Profile.html" aria-label="Profile" class="w-9 h-9 rounded-full overflow-hidden border border-champagne-gold/60 shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3nWrmqRvPa6HTpgQZJhtys86B6qliNhrMlBuEOSMB8WnZQC-NC00-jKsTPNlUEhMN-WtF93T8FdspOf0hE0NB0mVJbZeyHKRgyEcRgA3ZtgCMVQrPEiTwp49Rew9joWdTZal3l-_vfqJMxB-q8Lq-8wWI18Q0jQjHBWNxJQGk-eqLJFtHKpFK7gEqXIC8gjYDPOo8UpIp7HmiNXVetafUBc0WhLoOln9I-tqVrYOaIX8oFA" alt="Amir Khan" class="w-full h-full object-cover" data-stitch-original-src="2cca61bb416e9892===../../images/avatar_user.jpg">
+        </a>
+      </div>
+    </header>
+
+    <main class="flex flex-col gap-gutter-lg px-page-margin pt-gutter-md">
+      <!-- Subtle Quick Access Section (Does not dominate social feed) -->
+      <section aria-label="Quick Access" class="grid grid-cols-3 gap-gutter-sm">
+        <a href="../daily-reward/DailyReward.html" class="rounded bg-light-surface-container-low dark:bg-dark-surface-container/80 border border-light-outline-variant dark:border-dark-outline-variant px-gutter-sm py-gutter-sm flex items-center justify-center gap-1.5 hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-tap-feedback">
+          <span class="material-symbols-outlined text-title-md text-light-secondary dark:text-dark-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">calendar_today</span>
+          <span class="text-label-md font-label text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">Daily Reward</span>
+        </a>
+        <a href="../leaderboard/Leaderboard.html" class="rounded bg-light-surface-container-low dark:bg-dark-surface-container/80 border border-light-outline-variant dark:border-dark-outline-variant px-gutter-sm py-gutter-sm flex items-center justify-center gap-1.5 hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-tap-feedback">
+          <span class="material-symbols-outlined text-title-md text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">leaderboard</span>
+          <span class="text-label-md font-label text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">Leaderboard</span>
+        </a>
+        <a href="../tasks/Tasks.html" class="rounded bg-light-surface-container-low dark:bg-dark-surface-container/80 border border-light-outline-variant dark:border-dark-outline-variant px-gutter-sm py-gutter-sm flex items-center justify-center gap-1.5 hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-tap-feedback">
+          <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">task_alt</span>
+          <span class="text-label-md font-label text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">Tasks</span>
+        </a>
+      </section>
+
+      <!-- Social Media News Feed -->
+      <section aria-label="Social Feed" class="flex flex-col gap-gutter-lg" id="feed-list">
+
+        <!-- Post 1: Official Announcement + Single Image -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container/90 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg shadow-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqdRFaAre9vNIv23rBQeG_26JltFgloF_4JsJCyjztVCofhLxURZBru-Xd2ENDsb_2fcXKiuXEwTDgDD0ShstU1rkvVUeuRqcZxr7EG3-gZO4Zx1qPVTrH0e7DbZgVvB4LVfwpSeqfo10xIJ4_FdiwlHjmEpUIyieZWOB8VsO1jkU459xburwq6PYG3LLok-D-uBTJct5uF8TI-o6UE-XhnNs0lVXXdWqW-A1j9amEqFiZVAAs" alt="101 EARN Official" class="w-10 h-10 rounded-full object-cover border border-champagne-gold/50" data-stitch-original-src="a9a1cae55448abdf===../../images/logo_101earn.jpg">
+              <div>
+                <div class="flex items-center gap-1">
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">101 EARN Official</span>
+                  <span class="material-symbols-outlined text-title-md text-verified-blue" style="font-variation-settings: &#39;FILL&#39; 1;" title="Verified Account" aria-label="Verified">verified</span>
+                </div>
+                <p class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Official Announcement • 18m ago</p>
+              </div>
+            </div>
+            <span class="px-2 py-0.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container text-label-sm font-label" data-design-text-token="label-sm">Eligible</span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="title-md">AJK Coin Swap Pool v2 Now Live for All Verified Members</h2>
+            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Engage with community updates, verify your daily streak, and convert your earned points into AJK Coin seamlessly from your Wallet.
+            </p>
+          </div>
+
+          <div class="rounded overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuh99ii0DmdCSOQ7PfzYNUdSxyKK_DArN24Ep1Bf5Z08qGPE6PTOv4S--YVeGglswp4Pcja-bZZ7a2NQH5sczWrq9Ze8aYZ46MYTqISkbqfMXmEvJkyeobcSTp9k7BWGxUtgP0c1zrA2LgNot6XhukHbdvkvNJ7uYAHns5p6TS7YRLnouyWsrXnVxnoto4lPU042TYUyPZruVB16J3sMvdv85VgKVEHY3ymPAxpOC-Of6CvnHT7xKFkbc" alt="101 EARN AJK Coin Update" class="w-full h-44 object-cover" data-stitch-original-src="a030aaf12116ac9a===../../images/feed_post_banner.jpg">
+          </div>
+
+          <!-- Engagement Action Buttons -->
+          <footer class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-3 gap-gutter-xs">
+            <button type="button" class="like-btn flex flex-col items-center gap-0.5 py-gutter-xs rounded-sm hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition-colors" data-liked="false" data-count="1248">
+              <div class="flex items-center gap-1 text-light-on-surface dark:text-dark-on-surface">
+                <span class="material-symbols-outlined text-title-md like-icon" aria-hidden="true">favorite</span>
+                <span class="text-label-md tabular-nums like-count" data-design-text-token="label-md">1,248</span>
+              </div>
+              <span class="text-label-sm text-light-primary dark:text-dark-primary like-status" data-design-text-token="label-sm">+10 PTS • Available</span>
+            </button>
+
+            <button type="button" class="comment-btn flex flex-col items-center gap-0.5 py-gutter-xs rounded-sm hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition-colors">
+              <div class="flex items-center gap-1 text-light-on-surface dark:text-dark-on-surface">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble</span>
+                <span class="text-label-md tabular-nums" data-design-text-token="label-md">184</span>
+              </div>
+              <span class="text-label-sm text-light-success dark:text-dark-success" data-design-text-token="label-sm">+15 PTS • Credited</span>
+            </button>
+
+            <button type="button" class="share-btn flex flex-col items-center gap-0.5 py-gutter-xs rounded-sm hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition-colors" data-count="92">
+              <div class="flex items-center gap-1 text-light-on-surface dark:text-dark-on-surface">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>
+                <span class="text-label-md tabular-nums share-count" data-design-text-token="label-md">92</span>
+              </div>
+              <span class="text-label-sm text-light-secondary dark:text-dark-secondary share-status" data-design-text-token="label-sm">+25 PTS • Available</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Post 2: Multiple-Image Gallery Post -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container/90 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg shadow-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDy_LSwuUd155BM8m0OTSh7TuTlvguiO1I-dRg9BKxFZcRAtdJnRr_S1ceCeWL4abucKMEzxh6JhW-cW4_zF-Gxk8fMvdXjicKuxqCHzTwCZxUdKWoJ3057tDvq_JBvNjwQkJ0qmeMKcjztmC9hiYxCcKcR-gBbIEtHH4DMU1qL_xPJNaZMplbvtLt1lTlEs9D6eYQZps68a2E-lqx-IuKvBem2W7VMbDHtBTjzL4sd9j6ij4pNH8si" alt="Ayesha Malik" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="11ac971e87278ed9===../../images/avatar_creator1.jpg">
+              <div>
+                <div class="flex items-center gap-1">
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Ayesha Malik</span>
+                  <span class="material-symbols-outlined text-title-md text-verified-blue" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Verified">verified</span>
+                </div>
+                <p class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Creator Hub • 2h ago</p>
+              </div>
+            </div>
+          </header>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Weekend Creator Meetup Highlights</h2>
+            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              Great energy with fellow 101 EARN contributors sharing tips on consistent daily streaks and verified referrals.
+            </p>
+          </div>
+
+          <!-- Multiple-image gallery -->
+          <div class="grid grid-cols-2 gap-gutter-xs rounded overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxUb6y7D3ezAPuAcnq-DY-qyy-XtAfhoiCG_h3Q3pyyynUpwOiXYggHPgOnlPpa6RwFaQ0tJJ4arbSwxvsBYJJRORrTCbrhU9I-UVZnZLyFpnpqZgU_UYqdcgk8D6ciBr2xwijSnTxXCoA-BHtPOuWot1eIXmSgn2N6-undGMGp46qKrVZCNfUWO1gh1ORKC9gaQYT7Ot3yNY3mP580eUfFOhb2c3VitYq-emuk0SMg-w9D0P8FA7RJUJTHUw" alt="Community meetup photo 1" class="w-full h-36 object-cover" data-stitch-original-src="ad760fe3cd76dde4===../../images/feed_post_community.jpg">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuh99ii0DmdCSOQ7PfzYNUdSxyKK_DArN24Ep1Bf5Z08qGPE6PTOv4S--YVeGglswp4Pcja-bZZ7a2NQH5sczWrq9Ze8aYZ46MYTqISkbqfMXmEvJkyeobcSTp9k7BWGxUtgP0c1zrA2LgNot6XhukHbdvkvNJ7uYAHns5p6TS7YRLnouyWsrXnVxnoto4lPU042TYUyPZruVB16J3sMvdv85VgKVEHY3ymPAxpOC-Of6CvnHT7xKFkbc" alt="Community meetup photo 2" class="w-full h-36 object-cover" data-stitch-original-src="a030aaf12116ac9a===../../images/feed_post_banner.jpg">
+              <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-midnight-navy/80 text-pure-white text-label-sm font-label">+3 photos</span>
+            </div>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-3 gap-gutter-xs">
+            <button type="button" class="like-btn flex flex-col items-center gap-0.5 py-gutter-xs rounded-sm hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high" data-liked="true" data-count="412">
+              <div class="flex items-center gap-1 text-light-primary dark:text-dark-primary">
+                <span class="material-symbols-outlined text-title-md like-icon" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                <span class="text-label-md tabular-nums like-count" data-design-text-token="label-md">412</span>
+              </div>
+              <span class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant like-status" data-design-text-token="label-sm">Already Rewarded</span>
+            </button>
+
+            <button type="button" class="comment-btn flex flex-col items-center gap-0.5 py-gutter-xs rounded-sm hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high">
+              <div class="flex items-center gap-1 text-light-on-surface dark:text-dark-on-surface">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble</span>
+                <span class="text-label-md tabular-nums" data-design-text-token="label-md">63</span>
+              </div>
+              <span class="text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">+15 PTS • Available</span>
+            </button>
+
+            <button type="button" class="share-btn flex flex-col items-center gap-0.5 py-gutter-xs rounded-sm hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high" data-count="28">
+              <div class="flex items-center gap-1 text-light-on-surface dark:text-dark-on-surface">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>
+                <span class="text-label-md tabular-nums share-count" data-design-text-token="label-md">28</span>
+              </div>
+              <span class="text-label-sm text-light-warning dark:text-dark-warning share-status" data-design-text-token="label-sm">Pending Verification</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Post 3: Sponsored / Promotional Post -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container/90 backdrop-blur-md border border-champagne-gold/30 p-gutter-lg shadow-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDeJWAG_hYKanda0F_10VPIfLMj7ab73khJHPd7-uv1fwn1LEJqn_yy_ZC1ZOqGFJjOqL_FaEoLfvxwTRnVSAcBnh2mRwjxPeuoKi9XTcK1hic9GZGFUrxDaSHIvgZIs47Ox2B7jCVo30wo-PG_UfM16UdY7Rstp8Qs9Z91Qf4pzRs_X2Tw0t9IAgCcVKUlnxHu4yQt9m2FSsh2OVMUvexNAedBHfn_XXDV5fOyC_442Vf8xPDdx_Rbpg" alt="Zain Tech" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="57d6a4c3eaa1dbbc===../../images/avatar_creator2.jpg">
+              <div>
+                <div class="flex items-center gap-1">
+                  <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Zain Digital</span>
+                </div>
+                <p class="text-label-sm text-light-secondary dark:text-dark-secondary font-label" data-design-text-token="label-sm">Sponsored • Promotional</p>
+              </div>
+            </div>
+            <span class="px-2 py-0.5 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant text-label-sm font-label" data-design-text-token="label-sm">Not Eligible</span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Understanding Video Task Verification</h2>
+            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              Platform-controlled video posts include server-side engagement checks. Sponsored posts marked Not Eligible do not award engagement points.
+            </p>
+          </div>
+
+          <div class="relative rounded overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant bg-midnight-navy">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuh99ii0DmdCSOQ7PfzYNUdSxyKK_DArN24Ep1Bf5Z08qGPE6PTOv4S--YVeGglswp4Pcja-bZZ7a2NQH5sczWrq9Ze8aYZ46MYTqISkbqfMXmEvJkyeobcSTp9k7BWGxUtgP0c1zrA2LgNot6XhukHbdvkvNJ7uYAHns5p6TS7YRLnouyWsrXnVxnoto4lPU042TYUyPZruVB16J3sMvdv85VgKVEHY3ymPAxpOC-Of6CvnHT7xKFkbc" alt="Video thumbnail" class="w-full h-40 object-cover opacity-75" data-stitch-original-src="a030aaf12116ac9a===../../images/feed_post_banner.jpg">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span class="w-12 h-12 rounded-full bg-midnight-navy/80 border border-pure-white/30 flex items-center justify-center text-pure-white">
+                <span class="material-symbols-outlined text-headline-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+              </span>
+            </div>
+            <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-midnight-navy/85 text-pure-white font-mono text-label-sm">01:24</span>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-3 gap-gutter-xs">
+            <div class="flex flex-col items-center gap-0.5 py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite_border</span>
+                <span class="text-label-md tabular-nums" data-design-text-token="label-md">95</span>
+              </div>
+              <span class="text-label-sm" data-design-text-token="label-sm">Not Eligible</span>
+            </div>
+            <button type="button" class="comment-btn flex flex-col items-center gap-0.5 py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble_outline</span>
+                <span class="text-label-md tabular-nums" data-design-text-token="label-md">14</span>
+              </div>
+              <span class="text-label-sm" data-design-text-token="label-sm">Not Eligible</span>
+            </button>
+            <button type="button" class="share-btn flex flex-col items-center gap-0.5 py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant" data-count="7">
+              <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>
+                <span class="text-label-md tabular-nums share-count" data-design-text-token="label-md">7</span>
+              </div>
+              <span class="text-label-sm share-status" data-design-text-token="label-sm">Not Eligible</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Load More Posts -->
+        <button type="button" id="load-more-btn" class="w-full py-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-label-lg font-label text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary">
+          <span class="text-label-lg font-label" data-design-text-token="label-lg">Load More Posts</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- Fixed 5-Tab Bottom Navigation -->
+    <nav aria-label="Main Navigation" class="fixed bottom-0 left-0 right-0 z-40 max-w-md mx-auto bg-light-surface/95 dark:bg-dark-surface/90 backdrop-blur-md border-t border-light-outline-variant dark:border-dark-outline-variant px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 items-center">
+        <a href="../home/HomeFeed.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-light-primary dark:text-dark-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Home</span>
+        </a>
+        <a href="../tasks/Tasks.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">task_alt</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Tasks</span>
+        </a>
+        <a href="../referrals/Referrals.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">group_add</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Referrals</span>
+        </a>
+        <a href="../wallet/Wallet.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">account_balance_wallet</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Wallet</span>
+        </a>
+        <a href="../profile/Profile.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Profile</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Comments Bottom Sheet -->
+  <div id="comments-sheet" hidden class="fixed inset-0 z-50 bg-midnight-navy/80 backdrop-blur-sm flex items-end justify-center">
+    <div class="w-full max-w-md rounded-t-xl bg-light-surface dark:bg-dark-surface-container border-t border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md max-h-[80vh]">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Comments</h3>
+          <p class="text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Potential Reward: +15 PTS • Backend Verified</p>
+        </div>
+        <button type="button" id="close-comments" aria-label="Close comments" class="w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high flex items-center justify-center">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-gutter-md overflow-y-auto py-gutter-xs" id="comments-list">
+        <div class="flex items-start gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDy_LSwuUd155BM8m0OTSh7TuTlvguiO1I-dRg9BKxFZcRAtdJnRr_S1ceCeWL4abucKMEzxh6JhW-cW4_zF-Gxk8fMvdXjicKuxqCHzTwCZxUdKWoJ3057tDvq_JBvNjwQkJ0qmeMKcjztmC9hiYxCcKcR-gBbIEtHH4DMU1qL_xPJNaZMplbvtLt1lTlEs9D6eYQZps68a2E-lqx-IuKvBem2W7VMbDHtBTjzL4sd9j6ij4pNH8si" alt="Ayesha" class="w-8 h-8 rounded-full object-cover shrink-0" data-stitch-original-src="11ac971e87278ed9===../../images/avatar_creator1.jpg">
+          <div class="flex-1 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low p-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <div class="flex items-center gap-1">
+                <span class="text-label-md font-label" data-design-text-token="label-md">Ayesha Malik</span>
+                <span class="material-symbols-outlined text-label-md text-verified-blue" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+              </div>
+              <span class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">5m ago</span>
+            </div>
+            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-0.5" data-design-text-token="body-md">Smooth swap experience! My AJK Coin balance updated right after server confirmation.</p>
+          </div>
+        </div>
+      </div>
+      <form id="comment-form" class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+        <input id="comment-input" type="text" required placeholder="Write a comment..." class="flex-1 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-light-on-surface dark:text-dark-on-surface">
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label">
+          <span class="text-label-lg font-label" data-design-text-token="label-lg">Post</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Android Native Share Sheet Preview -->
+  <div id="share-sheet" hidden class="fixed inset-0 z-50 bg-midnight-navy/80 backdrop-blur-sm flex items-end justify-center">
+    <div class="w-full max-w-md rounded-t-xl bg-light-surface dark:bg-dark-surface-container border-t border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h3 class="font-headline text-headline-md" data-design-text-token="headline-md">Android Share Sheet</h3>
+        <button type="button" id="close-share" aria-label="Close share sheet"><span class="material-symbols-outlined">close</span></button>
+      </div>
+      <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+        External shares remain <strong class="text-light-secondary dark:text-dark-secondary">Pending Verification</strong> until confirmed by the backend. We never falsely mark external shares as verified.
+      </p>
+      <div class="grid grid-cols-4 gap-gutter-sm text-center py-gutter-sm">
+        <button type="button" class="share-target flex flex-col items-center gap-1 p-gutter-sm rounded hover:bg-dark-surface-container-high"><span class="material-symbols-outlined text-headline-lg text-emerald-green">content_copy</span><span class="text-label-sm">Copy Link</span></button>
+        <button type="button" class="share-target flex flex-col items-center gap-1 p-gutter-sm rounded hover:bg-dark-surface-container-high"><span class="material-symbols-outlined text-headline-lg text-verified-blue">send</span><span class="text-label-sm">Messages</span></button>
+        <button type="button" class="share-target flex flex-col items-center gap-1 p-gutter-sm rounded hover:bg-dark-surface-container-high"><span class="material-symbols-outlined text-headline-lg text-champagne-gold">mail</span><span class="text-label-sm">Email</span></button>
+        <button type="button" class="share-target flex flex-col items-center gap-1 p-gutter-sm rounded hover:bg-dark-surface-container-high"><span class="material-symbols-outlined text-headline-lg">more_horiz</span><span class="text-label-sm">More</span></button>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="2cca61bb416e9892===../../images/avatar_user.jpg">
+    document.querySelectorAll('.like-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const liked = btn.dataset.liked === 'true';
+        let count = parseInt(btn.dataset.count, 10);
+        btn.dataset.liked = (!liked).toString();
+        count = liked ? count - 1 : count + 1;
+        btn.dataset.count = count.toString();
+        btn.querySelector('.like-count').textContent = count.toLocaleString();
+        const icon = btn.querySelector('.like-icon');
+        icon.style.fontVariationSettings = !liked ? "'FILL' 1" : "'FILL' 0";
+        btn.querySelector('.like-status').textContent = !liked ? 'Pending Verification' : '+10 PTS • Available';
+      });
+    });
+
+    const commentsSheet = document.getElementById('comments-sheet');
+    document.querySelectorAll('.comment-btn').forEach(b => b.addEventListener('click', () => commentsSheet.hidden = false));
+    document.getElementById('close-comments').addEventListener('click', () => commentsSheet.hidden = true);
+    document.getElementById('comment-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('comment-input');
+      if (!input.value.trim()) return;
+      const item = document.createElement('div');
+      item.className = 'flex items-start gap-gutter-sm';
+      item.innerHTML = `<img src="https://lh3.googleusercontent.com/aida/ALJJyrA3nWrmqRvPa6HTpgQZJhtys86B6qliNhrMlBuEOSMB8WnZQC-NC00-jKsTPNlUEhMN-WtF93T8FdspOf0hE0NB0mVJbZeyHKRgyEcRgA3ZtgCMVQrPEiTwp49Rew9joWdTZal3l-_vfqJMxB-q8Lq-8wWI18Q0jQjHBWNxJQGk-eqLJFtHKpFK7gEqXIC8gjYDPOo8UpIp7HmiNXVetafUBc0WhLoOln9I-tqVrYOaIX8oFA" alt="Amir Khan" class="w-8 h-8 rounded-full object-cover shrink-0"><div class="flex-1 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low p-gutter-sm"><div class="flex items-center justify-between"><span class="text-label-md font-label">Amir Khan</span><span class="text-label-sm text-dark-warning">Pending Verification</span></div><p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-0.5"></p></div>`;
+      item.querySelector('p').textContent = input.value;
+      document.getElementById('comments-list').appendChild(item);
+      input.value = '';
+    });
+
+    const shareSheet = document.getElementById('share-sheet');
+    document.querySelectorAll('.share-btn').forEach(b => b.addEventListener('click', () => shareSheet.hidden = false));
+    document.getElementById('close-share').addEventListener('click', () => shareSheet.hidden = true);
+    document.querySelectorAll('.share-target').forEach(b => b.addEventListener('click', () => { shareSheet.hidden = true; }));
+
+    document.getElementById('load-more-btn').addEventListener('click', (e) => {
+      e.currentTarget.querySelector('span').textContent = 'All recent posts loaded';
+      e.currentTarget.disabled = true;
+    });
+  </script>
+
+
+</body></html>

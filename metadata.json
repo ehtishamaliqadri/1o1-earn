@@ -1,0 +1,8 @@
+{
+  "name": "1o1 EARN",
+  "description": "Social Engagement Verified Rewards — Earn verified points through community posts, daily streaks, tasks, referrals, and a two-stage AJK Coin wallet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

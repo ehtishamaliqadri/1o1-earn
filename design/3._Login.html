@@ -1,0 +1,263 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — 101 EARN</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="de7945132c63793d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-navy': '#101827',
+        'deep-blue': '#172438',
+        'emerald-green': '#13B981',
+        'champagne-gold': '#E6B85C',
+        'pure-white': '#FFFFFF',
+        'verified-blue': '#1D9BF0',
+        'silver-medal': '#CBD5E1',
+        'bronze-medal': '#D97706',
+        'light-primary': '#006C49',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#70FBBE',
+        'light-on-primary-container': '#002113',
+        'light-secondary': '#7B5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDEA4',
+        'light-on-secondary-container': '#261900',
+        'light-surface': '#FDFBFF',
+        'light-surface-container-low': '#ECF0FF',
+        'light-surface-container': '#DBE2F8',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface': '#101827',
+        'light-on-surface-variant': '#3F4758',
+        'light-outline': '#6F778A',
+        'light-outline-variant': '#BFC6DB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-success': '#006C49',
+        'light-on-success': '#FFFFFF',
+        'light-warning': '#97711A',
+        'light-on-warning': '#070707',
+        'dark-primary': '#13B981',
+        'dark-on-primary': '#002113',
+        'dark-primary-container': '#005236',
+        'dark-on-primary-container': '#BEFFDB',
+        'dark-secondary': '#E6B85C',
+        'dark-on-secondary': '#261900',
+        'dark-secondary-container': '#5D4200',
+        'dark-on-secondary-container': '#FFEFD6',
+        'dark-surface': '#101827',
+        'dark-surface-container-low': '#141C2B',
+        'dark-surface-container': '#172438',
+        'dark-surface-container-high': '#243145',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#BFC6DB',
+        'dark-outline': '#8991A4',
+        'dark-outline-variant': '#293041',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-success': '#4FDEA3',
+        'dark-on-success': '#002113',
+        'dark-warning': '#EEC063',
+        'dark-on-warning': '#261900',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '120ms',
+        'sheet-enter': '240ms',
+        'feed-update': '200ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'sheet-enter': '0ms',
+        'feed-update': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'feed-update': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col justify-between px-page-margin py-gutter-lg gap-gutter-lg">
+    <!-- Header -->
+    <header class="flex items-center justify-between">
+      <a href="../welcome/Welcome.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to welcome" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+      </a>
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqdRFaAre9vNIv23rBQeG_26JltFgloF_4JsJCyjztVCofhLxURZBru-Xd2ENDsb_2fcXKiuXEwTDgDD0ShstU1rkvVUeuRqcZxr7EG3-gZO4Zx1qPVTrH0e7DbZgVvB4LVfwpSeqfo10xIJ4_FdiwlHjmEpUIyieZWOB8VsO1jkU459xburwq6PYG3LLok-D-uBTJct5uF8TI-o6UE-XhnNs0lVXXdWqW-A1j9amEqFiZVAAs" alt="101 EARN" class="w-7 h-7 rounded-sm object-cover" data-stitch-original-src="a9a1cae55448abdf===../../images/logo_101earn.jpg">
+        <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">101 EARN</span>
+      </div>
+      <div class="w-10"></div>
+    </header>
+
+    <main class="flex flex-col gap-gutter-xl my-auto">
+      <div>
+        <h1 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Welcome Back</h1>
+        <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Sign in with your Email, Username, or Phone Number.</p>
+      </div>
+
+      <!-- Dynamic State Banner (Error / Connection Failed / Verification Required) -->
+      <div id="state-banner" hidden class="rounded-md p-gutter-md border flex items-start gap-gutter-sm">
+        <span id="state-icon" class="material-symbols-outlined text-title-md shrink-0 mt-0.5" aria-hidden="true">error</span>
+        <div class="flex-1">
+          <p id="state-title" class="text-label-lg font-label" data-design-text-token="label-lg"></p>
+          <p id="state-desc" class="text-body-md" data-design-text-token="body-md"></p>
+        </div>
+      </div>
+
+      <form id="login-form" class="flex flex-col gap-gutter-md">
+        <!-- Single Identifier Field -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+          <span class="text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-label" data-design-text-token="label-md">Email, Username, or Phone Number</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant dark:text-dark-on-surface-variant text-headline-md" aria-hidden="true">person</span>
+            <input type="text" required value="@amir_khan" placeholder="email@domain.com, @username, or +92..." class="w-full rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant pl-11 pr-gutter-lg py-gutter-md text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-outline dark:placeholder:text-dark-outline focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+          </div>
+        </label>
+
+        <!-- Password with visibility toggle -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+          <span class="text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-label" data-design-text-token="label-md">Password</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant dark:text-dark-on-surface-variant text-headline-md" aria-hidden="true">lock</span>
+            <input id="login-password" type="password" required value="••••••••••" placeholder="Enter your password" class="w-full rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant pl-11 pr-11 py-gutter-md text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-outline dark:placeholder:text-dark-outline focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+            <button type="button" id="toggle-login-pw" aria-label="Show password" class="absolute right-3 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </label>
+
+        <!-- Remember me & Email-only Forgot Password -->
+        <div class="flex items-center justify-between pt-gutter-xs">
+          <label class="inline-flex items-center gap-gutter-xs cursor-pointer">
+            <input type="checkbox" checked class="rounded-sm border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container text-light-primary dark:text-dark-primary focus:ring-dark-primary">
+            <span class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Remember me</span>
+          </label>
+          <a href="../forgot-password/ForgotPassword.html" class="text-label-md text-light-primary dark:text-dark-primary font-label" data-design-text-token="label-md">Forgot Password?</a>
+        </div>
+
+        <button type="submit" id="login-submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label shadow-lg shadow-emerald-green/20 hover:opacity-95 active:scale-95 transition-transform duration-tap-feedback mt-gutter-sm">
+          <span class="text-label-lg font-label" data-design-text-token="label-lg">Login</span>
+        </button>
+      </form>
+
+      <!-- Required Screen States Inspector -->
+      <section class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container/60 border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <span class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant font-label" data-design-text-token="label-sm">Preview Auth States</span>
+        <div class="flex flex-wrap gap-gutter-xs">
+          <button type="button" data-state="normal" class="state-chip px-2.5 py-1 rounded-full text-label-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">Default</button>
+          <button type="button" data-state="loading" class="state-chip px-2.5 py-1 rounded-full text-label-sm bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant">Loading</button>
+          <button type="button" data-state="error" class="state-chip px-2.5 py-1 rounded-full text-label-sm bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant">Error</button>
+          <button type="button" data-state="verify" class="state-chip px-2.5 py-1 rounded-full text-label-sm bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant">Verification Required</button>
+          <button type="button" data-state="offline" class="state-chip px-2.5 py-1 rounded-full text-label-sm bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant">Connection Failed</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="text-center pb-gutter-sm">
+      <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+        New to 101 EARN? <a href="../create-account/CreateAccount.html" class="text-light-primary dark:text-dark-primary font-label">Create Account</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    const pw = document.getElementById('login-password');
+    const toggle = document.getElementById('toggle-login-pw');
+    toggle.addEventListener('click', () => {
+      const show = pw.type === 'password';
+      pw.type = show ? 'text' : 'password';
+      toggle.querySelector('span').textContent = show ? 'visibility_off' : 'visibility';
+    });
+
+    document.getElementById('login-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      window.location.href = '../home/HomeFeed.html';
+    });
+
+    const banner = document.getElementById('state-banner');
+    const icon = document.getElementById('state-icon');
+    const title = document.getElementById('state-title');
+    const desc = document.getElementById('state-desc');
+    const submitBtn = document.getElementById('login-submit');
+
+    document.querySelectorAll('.state-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        const s = chip.dataset.state;
+        banner.hidden = s === 'normal';
+        submitBtn.disabled = s === 'loading';
+        submitBtn.querySelector('span').textContent = s === 'loading' ? 'Signing in...' : 'Login';
+        banner.className = 'rounded-md p-gutter-md border flex items-start gap-gutter-sm ';
+        if (s === 'error') {
+          banner.className += 'bg-light-error/15 dark:bg-dark-error/15 border-light-error dark:border-dark-error text-light-error dark:text-dark-error';
+          icon.textContent = 'error';
+          title.textContent = 'Invalid Credentials';
+          desc.textContent = 'Check your email, username, phone number, or password and try again.';
+        } else if (s === 'verify') {
+          banner.className += 'bg-light-secondary-container dark:bg-dark-secondary-container border-champagne-gold text-light-on-secondary-container dark:text-dark-on-secondary-container';
+          icon.textContent = 'mark_email_unread';
+          title.textContent = 'Verification Required';
+          desc.textContent = 'Please verify your email address before accessing your account.';
+        } else if (s === 'offline') {
+          banner.className += 'bg-light-surface-container dark:bg-dark-surface-container-high border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface';
+          icon.textContent = 'wifi_off';
+          title.textContent = 'Connection Failed';
+          desc.textContent = 'Unable to reach /api/v1/auth/login. Check your connection or backup API endpoint.';
+        }
+      });
+    });
+  </script>
+
+
+</body></html>

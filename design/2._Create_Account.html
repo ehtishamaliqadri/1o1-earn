@@ -1,0 +1,294 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account — 101 EARN</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="de7945132c63793d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-navy': '#101827',
+        'deep-blue': '#172438',
+        'emerald-green': '#13B981',
+        'champagne-gold': '#E6B85C',
+        'pure-white': '#FFFFFF',
+        'verified-blue': '#1D9BF0',
+        'silver-medal': '#CBD5E1',
+        'bronze-medal': '#D97706',
+        'light-primary': '#006C49',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#70FBBE',
+        'light-on-primary-container': '#002113',
+        'light-secondary': '#7B5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDEA4',
+        'light-on-secondary-container': '#261900',
+        'light-surface': '#FDFBFF',
+        'light-surface-container-low': '#ECF0FF',
+        'light-surface-container': '#DBE2F8',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface': '#101827',
+        'light-on-surface-variant': '#3F4758',
+        'light-outline': '#6F778A',
+        'light-outline-variant': '#BFC6DB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-success': '#006C49',
+        'light-on-success': '#FFFFFF',
+        'light-warning': '#97711A',
+        'light-on-warning': '#070707',
+        'dark-primary': '#13B981',
+        'dark-on-primary': '#002113',
+        'dark-primary-container': '#005236',
+        'dark-on-primary-container': '#BEFFDB',
+        'dark-secondary': '#E6B85C',
+        'dark-on-secondary': '#261900',
+        'dark-secondary-container': '#5D4200',
+        'dark-on-secondary-container': '#FFEFD6',
+        'dark-surface': '#101827',
+        'dark-surface-container-low': '#141C2B',
+        'dark-surface-container': '#172438',
+        'dark-surface-container-high': '#243145',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#BFC6DB',
+        'dark-outline': '#8991A4',
+        'dark-outline-variant': '#293041',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-success': '#4FDEA3',
+        'dark-on-success': '#002113',
+        'dark-warning': '#EEC063',
+        'dark-on-warning': '#261900',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '120ms',
+        'sheet-enter': '240ms',
+        'feed-update': '200ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'sheet-enter': '0ms',
+        'feed-update': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'feed-update': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col px-page-margin py-gutter-lg gap-gutter-lg">
+    <!-- Contextual Header -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <a href="../welcome/Welcome.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to welcome" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+      </a>
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqdRFaAre9vNIv23rBQeG_26JltFgloF_4JsJCyjztVCofhLxURZBru-Xd2ENDsb_2fcXKiuXEwTDgDD0ShstU1rkvVUeuRqcZxr7EG3-gZO4Zx1qPVTrH0e7DbZgVvB4LVfwpSeqfo10xIJ4_FdiwlHjmEpUIyieZWOB8VsO1jkU459xburwq6PYG3LLok-D-uBTJct5uF8TI-o6UE-XhnNs0lVXXdWqW-A1j9amEqFiZVAAs" alt="101 EARN" class="w-7 h-7 rounded-sm object-cover" data-stitch-original-src="a9a1cae55448abdf===../../images/logo_101earn.jpg">
+        <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">101 EARN</span>
+      </div>
+      <div class="w-10"></div>
+    </header>
+
+    <div>
+      <h1 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Create Account</h1>
+      <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Start earning verified social engagement rewards.</p>
+    </div>
+
+    <!-- Backend Verification Config Preview -->
+    <section class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container/80 border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between">
+        <span class="text-label-md text-light-secondary dark:text-dark-secondary font-label" data-design-text-token="label-md">Backend Verification Config</span>
+        <span class="text-label-sm font-mono text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">/api/v1/config</span>
+      </div>
+      <div class="flex flex-wrap gap-gutter-sm">
+        <label class="inline-flex items-center gap-gutter-xs text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant cursor-pointer">
+          <input type="checkbox" id="cfg-email" checked class="rounded-sm border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-primary dark:text-dark-primary focus:ring-dark-primary">
+          <span data-design-text-token="label-sm">Email Verification Required</span>
+        </label>
+        <label class="inline-flex items-center gap-gutter-xs text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant cursor-pointer">
+          <input type="checkbox" id="cfg-phone" class="rounded-sm border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-primary dark:text-dark-primary focus:ring-dark-primary">
+          <span data-design-text-token="label-sm">Phone Verification Required</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Registration Form (Exact Field Order) -->
+    <form id="register-form" class="flex flex-col gap-gutter-md">
+      <!-- 1. Full Name -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+        <span class="text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-label" data-design-text-token="label-md">1. Full Name</span>
+        <input type="text" required placeholder="Amir Khan" class="w-full rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg py-gutter-md text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-outline dark:placeholder:text-dark-outline focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+      </label>
+
+      <!-- 2. Email Address -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+        <span class="text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-label" data-design-text-token="label-md">2. Email Address</span>
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant dark:text-dark-on-surface-variant text-headline-md" aria-hidden="true">mail</span>
+          <input type="email" required inputmode="email" placeholder="amir.khan@domain.com" class="w-full rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant pl-11 pr-gutter-lg py-gutter-md text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-outline dark:placeholder:text-dark-outline focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+        </div>
+      </label>
+
+      <!-- 3. Phone Number -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+        <span class="text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-label" data-design-text-token="label-md">3. Phone Number</span>
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant dark:text-dark-on-surface-variant text-headline-md" aria-hidden="true">call</span>
+          <input type="tel" required inputmode="tel" placeholder="+92 300 1234567" class="w-full rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant pl-11 pr-gutter-lg py-gutter-md text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-outline dark:placeholder:text-dark-outline focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+        </div>
+      </label>
+
+      <!-- 4. Password -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+        <span class="text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-label" data-design-text-token="label-md">4. Password</span>
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant dark:text-dark-on-surface-variant text-headline-md" aria-hidden="true">lock</span>
+          <input id="reg-password" type="password" required placeholder="Create a strong password" class="w-full rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant pl-11 pr-11 py-gutter-md text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-outline dark:placeholder:text-dark-outline focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+          <button type="button" id="toggle-reg-pw" aria-label="Show password" class="absolute right-3 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+          </button>
+        </div>
+      </label>
+
+      <!-- 5. Referral Code (Optional) -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+        <span class="text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-label" data-design-text-token="label-md">5. Referral Code (Optional)</span>
+        <input type="text" placeholder="e.g. EARN101-FRIEND" class="w-full rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg py-gutter-md font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-outline dark:placeholder:text-dark-outline focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+      </label>
+
+      <!-- 6. Terms & Conditions acceptance checkbox -->
+      <label class="flex items-start gap-gutter-sm cursor-pointer pt-gutter-xs">
+        <input type="checkbox" required checked class="mt-0.5 rounded-sm border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container text-light-primary dark:text-dark-primary focus:ring-dark-primary">
+        <span class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+          I accept the <span class="text-light-primary dark:text-dark-primary font-label">Terms &amp; Conditions</span> and Privacy Policy.
+        </span>
+      </label>
+
+      <!-- IP / Multi-account protection compatibility notice -->
+      <div class="rounded-sm bg-light-surface-container-low dark:bg-dark-surface-container/60 border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm flex items-start gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0 mt-0.5" aria-hidden="true">shield</span>
+        <p class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">
+          To keep rewards fair, registrations are checked for duplicate IP or automated activity. Additional verification may be requested if flagged.
+        </p>
+      </div>
+
+      <!-- 7. Register Button -->
+      <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label shadow-lg shadow-emerald-green/20 hover:opacity-95 active:scale-95 transition-transform duration-tap-feedback">
+        <span data-design-text-token="label-lg">Register</span>
+      </button>
+    </form>
+
+    <p class="text-center text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant pb-gutter-lg" data-design-text-token="body-md">
+      Already have an account? <a href="../login/Login.html" class="text-light-primary dark:text-dark-primary font-label">Login</a>
+    </p>
+  </div>
+
+  <!-- Verification Modal (Shown only when Email or Phone Verification is enabled) -->
+  <div id="verify-modal" hidden class="fixed inset-0 z-50 bg-midnight-navy/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-gutter-lg">
+    <div class="w-full max-w-md rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-lg shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Verification Required</h2>
+        <button type="button" id="close-verify" aria-label="Close" class="text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="verify-desc" class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+        Enter the verification code(s) configured by the backend.
+      </p>
+      <div id="verify-email-box" class="flex flex-col gap-gutter-xs">
+        <span class="text-label-md font-label text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Email OTP Code</span>
+        <input type="text" inputmode="numeric" placeholder="6-digit email code" class="w-full rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg py-gutter-md font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface">
+      </div>
+      <div id="verify-phone-box" class="flex flex-col gap-gutter-xs">
+        <span class="text-label-md font-label text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Phone SMS Code</span>
+        <input type="text" inputmode="numeric" placeholder="6-digit SMS code" class="w-full rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg py-gutter-md font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface">
+      </div>
+      <a href="../home/HomeFeed.html" class="w-full inline-flex items-center justify-center px-gutter-xl py-gutter-md rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label">
+        <span data-design-text-token="label-lg">Verify &amp; Continue to Home</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const pw = document.getElementById('reg-password');
+    const toggle = document.getElementById('toggle-reg-pw');
+    toggle.addEventListener('click', () => {
+      const show = pw.type === 'password';
+      pw.type = show ? 'text' : 'password';
+      toggle.querySelector('span').textContent = show ? 'visibility_off' : 'visibility';
+    });
+
+    const form = document.getElementById('register-form');
+    const modal = document.getElementById('verify-modal');
+    const cfgEmail = document.getElementById('cfg-email');
+    const cfgPhone = document.getElementById('cfg-phone');
+    const emailBox = document.getElementById('verify-email-box');
+    const phoneBox = document.getElementById('verify-phone-box');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!cfgEmail.checked && !cfgPhone.checked) {
+        window.location.href = '../home/HomeFeed.html';
+        return;
+      }
+      emailBox.hidden = !cfgEmail.checked;
+      phoneBox.hidden = !cfgPhone.checked;
+      modal.hidden = false;
+    });
+    document.getElementById('close-verify').addEventListener('click', () => { modal.hidden = true; });
+  </script>
+
+
+</body></html>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left '1' -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,38h6v32h-6z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27,42l10,-4v5l-10,4z" />
+    <!-- Center 'o' coin ring in Emerald & Gold -->
+    <path
+        android:fillColor="#13B981"
+        android:pathData="M54,41 A13,13 0 1,0 54,67 A13,13 0 1,0 54,41 Z M54,47 A7,7 0 1,1 54,61 A7,7 0 1,1 54,47 Z" />
+    <path
+        android:fillColor="#E6B85C"
+        android:pathData="M54,50 A4,4 0 1,0 54,58 A4,4 0 1,0 54,50 Z" />
+    <!-- Right '1' -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,38h6v32h-6z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M69,42l10,-4v5l-10,4z" />
+    <!-- Verified Accent Bar -->
+    <path
+        android:fillColor="#E6B85C"
+        android:pathData="M36,75h36v2.5h-36z" />
+</vector>

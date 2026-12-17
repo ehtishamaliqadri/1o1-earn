@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile — 101 EARN</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="de7945132c63793d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-navy': '#101827',
+        'deep-blue': '#172438',
+        'emerald-green': '#13B981',
+        'champagne-gold': '#E6B85C',
+        'pure-white': '#FFFFFF',
+        'verified-blue': '#1D9BF0',
+        'silver-medal': '#CBD5E1',
+        'bronze-medal': '#D97706',
+        'light-primary': '#006C49',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#70FBBE',
+        'light-on-primary-container': '#002113',
+        'light-secondary': '#7B5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDEA4',
+        'light-on-secondary-container': '#261900',
+        'light-surface': '#FDFBFF',
+        'light-surface-container-low': '#ECF0FF',
+        'light-surface-container': '#DBE2F8',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface': '#101827',
+        'light-on-surface-variant': '#3F4758',
+        'light-outline': '#6F778A',
+        'light-outline-variant': '#BFC6DB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-success': '#006C49',
+        'light-on-success': '#FFFFFF',
+        'light-warning': '#97711A',
+        'light-on-warning': '#070707',
+        'dark-primary': '#13B981',
+        'dark-on-primary': '#002113',
+        'dark-primary-container': '#005236',
+        'dark-on-primary-container': '#BEFFDB',
+        'dark-secondary': '#E6B85C',
+        'dark-on-secondary': '#261900',
+        'dark-secondary-container': '#5D4200',
+        'dark-on-secondary-container': '#FFEFD6',
+        'dark-surface': '#101827',
+        'dark-surface-container-low': '#141C2B',
+        'dark-surface-container': '#172438',
+        'dark-surface-container-high': '#243145',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#BFC6DB',
+        'dark-outline': '#8991A4',
+        'dark-outline-variant': '#293041',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-success': '#4FDEA3',
+        'dark-on-success': '#002113',
+        'dark-warning': '#EEC063',
+        'dark-on-warning': '#261900',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '120ms',
+        'sheet-enter': '240ms',
+        'feed-update': '200ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'sheet-enter': '0ms',
+        'feed-update': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'feed-update': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col pb-24">
+    <!-- Header -->
+    <header class="sticky top-0 z-30 bg-light-surface/90 dark:bg-dark-surface/85 backdrop-blur-md border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between">
+      <h1 class="font-headline text-headline-md" data-design-text-token="headline-md">Profile</h1>
+      <a href="../settings/Settings.html" aria-label="Settings" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+      </a>
+    </header>
+
+    <main class="flex flex-col gap-gutter-lg px-page-margin pt-gutter-lg">
+      <!-- Identity Card -->
+      <section class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container/90 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex items-center gap-gutter-md shadow-lg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3nWrmqRvPa6HTpgQZJhtys86B6qliNhrMlBuEOSMB8WnZQC-NC00-jKsTPNlUEhMN-WtF93T8FdspOf0hE0NB0mVJbZeyHKRgyEcRgA3ZtgCMVQrPEiTwp49Rew9joWdTZal3l-_vfqJMxB-q8Lq-8wWI18Q0jQjHBWNxJQGk-eqLJFtHKpFK7gEqXIC8gjYDPOo8UpIp7HmiNXVetafUBc0WhLoOln9I-tqVrYOaIX8oFA" alt="Amir Khan" class="w-16 h-16 rounded-full object-cover border-2 border-champagne-gold/70 shrink-0" data-stitch-original-src="2cca61bb416e9892===../../images/avatar_user.jpg">
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-1.5">
+            <h2 id="profile-name" class="font-headline text-headline-md truncate" data-design-text-token="headline-md">Amir Khan</h2>
+            <span class="material-symbols-outlined text-title-md text-verified-blue shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" title="Admin-Controlled Verified Badge" aria-label="Verified">verified</span>
+          </div>
+          <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">@amir_khan</p>
+          <span class="inline-flex items-center gap-1 mt-1 px-2 py-0.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container text-label-sm font-label" data-design-text-token="label-sm">Active • Verified</span>
+        </div>
+      </section>
+
+      <!-- Account Information (Email, Phone, User ID are strictly Read-Only) -->
+      <section class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container/80 border border-light-outline-variant dark:border-dark-outline-variant divide-y divide-light-outline-variant dark:divide-dark-outline-variant">
+        <div class="p-gutter-md flex items-center justify-between">
+          <span class="text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Unique User ID (Read-Only)</span>
+          <span class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-md">USR-101-84920</span>
+        </div>
+        <div class="p-gutter-md flex items-center justify-between">
+          <span class="text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Email (Read-Only)</span>
+          <span class="text-body-md" data-design-text-token="body-md">amir.khan@domain.com</span>
+        </div>
+        <div class="p-gutter-md flex items-center justify-between">
+          <span class="text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Phone (Read-Only)</span>
+          <span class="text-body-md tabular-nums" data-design-text-token="body-md">+92 300 1234567</span>
+        </div>
+        <div class="p-gutter-md flex items-center justify-between">
+          <span class="text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Registration Date</span>
+          <span class="text-body-md" data-design-text-token="body-md">14 Jan 2026</span>
+        </div>
+      </section>
+
+      <!-- Profile Actions -->
+      <section class="flex flex-col gap-gutter-sm">
+        <button type="button" id="open-edit-profile" class="w-full p-gutter-md rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary" aria-hidden="true">edit</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Edit Profile</span>
+          </div>
+          <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </button>
+
+        <a href="../settings/Settings.html" class="w-full p-gutter-md rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-light-secondary dark:text-dark-secondary" aria-hidden="true">lock_reset</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Change Password &amp; Security</span>
+          </div>
+          <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </a>
+      </section>
+    </main>
+
+    <!-- Fixed 5-Tab Bottom Navigation -->
+    <nav aria-label="Main Navigation" class="fixed bottom-0 left-0 right-0 z-40 max-w-md mx-auto bg-light-surface/95 dark:bg-dark-surface/90 backdrop-blur-md border-t border-light-outline-variant dark:border-dark-outline-variant px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 items-center">
+        <a href="../home/HomeFeed.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Home</span>
+        </a>
+        <a href="../tasks/Tasks.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">task_alt</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Tasks</span>
+        </a>
+        <a href="../referrals/Referrals.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">group_add</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Referrals</span>
+        </a>
+        <a href="../wallet/Wallet.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">account_balance_wallet</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Wallet</span>
+        </a>
+        <a href="../profile/Profile.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-light-primary dark:text-dark-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+          <span class="text-label-sm font-label" data-design-text-token="label-sm">Profile</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Edit Profile Modal (Email, Phone, User ID remain read-only) -->
+  <div id="edit-profile-modal" hidden class="fixed inset-0 z-50 bg-midnight-navy/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-gutter-lg">
+    <form id="edit-profile-form" class="w-full max-w-md rounded-lg bg-light-surface dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h3 class="font-headline text-headline-md" data-design-text-token="headline-md">Edit Profile</h3>
+        <button type="button" id="close-edit-profile" aria-label="Close"><span class="material-symbols-outlined">close</span></button>
+      </div>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="text-label-md font-label text-light-on-surface-variant dark:text-dark-on-surface-variant">Full Name (Editable)</span>
+        <input type="text" id="edit-name-input" value="Amir Khan" class="rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm">
+      </label>
+      <label class="flex flex-col gap-gutter-xs opacity-60">
+        <span class="text-label-md font-label text-light-on-surface-variant dark:text-dark-on-surface-variant">Email (Read-Only)</span>
+        <input type="email" value="amir.khan@domain.com" disabled class="rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm cursor-not-allowed">
+      </label>
+      <label class="flex flex-col gap-gutter-xs opacity-60">
+        <span class="text-label-md font-label text-light-on-surface-variant dark:text-dark-on-surface-variant">Phone Number (Read-Only)</span>
+        <input type="tel" value="+92 300 1234567" disabled class="rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm cursor-not-allowed">
+      </label>
+      <button type="submit" class="w-full py-gutter-md rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label">Save Changes</button>
+    </form>
+  </div>
+
+  <script>
+    const modal = document.getElementById('edit-profile-modal');
+    document.getElementById('open-edit-profile').addEventListener('click', () => modal.hidden = false);
+    document.getElementById('close-edit-profile').addEventListener('click', () => modal.hidden = true);
+    document.getElementById('edit-profile-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('profile-name').textContent = document.getElementById('edit-name-input').value;
+      modal.hidden = true;
+    });
+  </script>
+
+
+</body></html>

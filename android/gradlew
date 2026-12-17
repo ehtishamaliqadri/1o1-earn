@@ -1,0 +1,23 @@
+#!/usr/bin/env sh
+set -eu
+
+SCRIPT_DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+WRAPPER_JAR="$SCRIPT_DIR/gradle/wrapper/gradle-wrapper.jar"
+
+if [ -f "$WRAPPER_JAR" ] && command -v java >/dev/null 2>&1; then
+  exec java -Xmx2048m -jar "$WRAPPER_JAR" "$@"
+fi
+
+if command -v gradle >/dev/null 2>&1; then
+  if [ ! -f "$WRAPPER_JAR" ]; then
+    gradle -p "$SCRIPT_DIR" wrapper --gradle-version 8.9
+    if [ -f "$WRAPPER_JAR" ] && command -v java >/dev/null 2>&1; then
+      exec java -Xmx2048m -jar "$WRAPPER_JAR" "$@"
+    fi
+  fi
+  exec gradle -p "$SCRIPT_DIR" "$@"
+fi
+
+echo "Error: Neither gradle-wrapper.jar (with JDK) nor a system 'gradle' binary is installed." >&2
+echo "Open the 'android/' folder in Android Studio or install JDK 17 + Gradle 8.9 + Android SDK 35." >&2
+exit 1
